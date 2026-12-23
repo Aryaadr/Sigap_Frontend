@@ -1,16 +1,64 @@
-# React + Vite
+# SIGAP — Web Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistem Informasi Pengaduan dan Penanganan Fasilitas Kampus (SIGAP) is a team project designed to help students report campus facility issues and support staff and administrators in handling those reports. This repository contains the React-based web client.
 
-Currently, two official plugins are available:
+## Key features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Role-specific interfaces for students (mahasiswa), staff (petugas), and administrators (admin).
+- Facility issue reporting forms and report information.
+- Dashboards, navigation, and statistical visualizations.
+- REST API integration for communication with the SIGAP backend.
 
-## React Compiler
+## My contribution
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+As a **Frontend Web & Mobile Developer** on the SIGAP team, I worked on the React web interface, role-specific dashboards, reporting forms and navigation, and REST API integration using Axios.
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+| --- | --- |
+| React & JavaScript | Web components and application logic |
+| React Router | Client-side navigation |
+| Tailwind CSS | Styling |
+| Axios | REST API communication |
+| Recharts | Data visualization |
+| Lucide React & Motion | Icons and interface animation |
+| Vite & ESLint | Development, build and linting |
+
+## Project structure
+
+- `src/` — React application source code.
+- `public/` — public static assets.
+- `package.json` — dependencies and npm scripts.
+- `vite.config.js` — development and build configuration.
+
+## Getting started
+
+### Requirements
+
+- Node.js and npm (a version compatible with the Vite version in `package.json`).
+- A running [SIGAP backend](https://github.com/Aryaadr/Sigap_Backend) and its database.
+
+```bash
+git clone https://github.com/Aryaadr/Sigap_Frontend.git
+cd Sigap_Frontend
+npm ci
+npm run dev
+```
+
+Open the local URL printed in the terminal. Make sure the frontend API base URL matches the running backend (the backend uses the `/v1` API prefix). Review the existing Axios configuration under `src/` and adjust the local address if needed.
+
+### Development commands
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Related repositories
+
+- [SIGAP Backend](https://github.com/Aryaadr/Sigap_Backend)
+- [SIGAP Mobile](https://github.com/Aryaadr/Sigap_Mobile)
+
+This is an academic team project. The web client requires access to a configured backend for API-dependent functionality.
